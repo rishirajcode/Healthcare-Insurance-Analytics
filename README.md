@@ -1,6 +1,6 @@
 # Insurance-data-analysis
 
-Dashboard Link - https://app.powerbi.com/view?r=eyJrIjoiNmM0NTQ2YTAtOGI0My00ZTM5LTkwZDktNTZkZWNkNDg4NTYyIiwidCI6IjU4YWYyNDZhLWVlNzYtNGYxYS05YzBmLWU0ZmY1Y2JjYTU1ZiJ9
+Dashboard Link: https://app.powerbi.com/view?r=eyJrIjoiNmM0NTQ2YTAtOGI0My00ZTM5LTkwZDktNTZkZWNkNDg4NTYyIiwidCI6IjU4YWYyNDZhLWVlNzYtNGYxYS05YzBmLWU0ZmY1Y2JjYTU1ZiJ9
 
 <br>
 
